@@ -7,9 +7,8 @@ PopcornPicks is more than just a movie recommender system; it's a gateway to a w
 ## Introduction
 
 <img
-  src="https://github.com/adipai/PopcornPicks/blob/master/asset/landing_page.png"
-  alt="Starship with iTerm2 and the Snazzy theme"
-  width="50%"
+  src="https://media.giphy.com/media/l1J9GIXk9w7OYsd5S/giphy.gif"
+  width="40%"
   align="right"
 />
 
