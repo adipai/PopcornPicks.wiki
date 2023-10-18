@@ -34,13 +34,13 @@ All buttons were open to be used irrespective of current state of the web applic
       *Solution: Have a deterministic user experience by guiding them to use the features as expected by the backend for seamless experience. We use popups on the frontend and code updates in the backend to render a seamless experience.*
 
 ## Test suite 
-We now have an automated test suite that runs every time code commits are made into the master branch, with code coverage report. 
+We now have an automated test suite that runs every time code commits are made into the master branch, with code coverage report. The test suite workflow runs can be seen [here](https://github.com/adipai/PopcornPicks/actions/workflows/unittest.yml) and code coverage analysis [here](https://github.com/adipai/PopcornPicks/actions/workflows/codecoverage.yml).
 
 ## Modularised code
 A small overhaul of the codebase to make it more modular for improving compatibility with unit testing, increasing code coverage and scalability.
 
 ## Coding standards
-We believe that well documented, modular and clean code makes everyone's life easier. We have incorporated automated Pylint code standard checks to make sure that every commit conforms to PEP8 python standards. We try our best to have score 10.00 to make sure our code is easy to work with (but with increasing codebase size, you could probably decide on a smaller threshold < 10.00). 
+We believe that well documented, modular and clean code makes everyone's life easier. We have incorporated automated Pylint checks to make sure that every commit conforms to PEP8 python standards. We try our best to have score 10.00 to make sure our code is easy to work with (but with increasing codebase size, you could probably decide on a smaller threshold < 10.00). You can find workflow runs [here](https://github.com/adipai/PopcornPicks/actions/workflows/pylint.yml)
 
 
 
