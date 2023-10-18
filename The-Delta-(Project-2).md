@@ -36,7 +36,7 @@ All buttons were open to be used irrespective of current state of the web applic
       *Solution: Have a deterministic user experience by guiding them to use the features as expected by the backend for seamless experience. We use popups on the frontend and code updates in the backend to render a seamless experience.*
 
 ## Test suite 
-We now have an automated test suite that runs every time code commits are made into the master branch, with code coverage report. The test suite workflow runs can be seen [here](https://github.com/adipai/PopcornPicks/actions/workflows/unittest.yml) and code coverage analysis [here](https://github.com/adipai/PopcornPicks/actions/workflows/codecoverage.yml).
+We now have an automated test suite(test_predict.py, test_search.py, test_util.py) that runs every time code commits are made into the master branch, with code coverage report. The test suite workflow runs can be seen [here](https://github.com/adipai/PopcornPicks/actions/workflows/unittest.yml) and code coverage analysis [here](https://github.com/adipai/PopcornPicks/actions/workflows/codecoverage.yml).
 
 ## Modularised code
 A small overhaul of the codebase to make it more modular for improving compatibility with unit testing, increasing code coverage and scalability.
