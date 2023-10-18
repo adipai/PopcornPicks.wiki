@@ -25,10 +25,12 @@ How do you know what to? What if you don't select enough movies? What if you don
 
 3. Repetitive occurrence of selected movies in movie search
 Movies once chosen in the search showed up in the search auto-complete, available to be chosen again. This leads to splicing and key errors in the server logs.
+
       *Solution: Users can choose a movie only once in the movie search (even if you like the movie so much 😆). The recommender system gets a unique list of inputs to do it's magic*
 
 4. No refresh on predict
 All buttons were open to be used irrespective of current state of the web application. This confuses the user, in that, gets them undecided on what to do next on the UI.
+
       *Solution: Have a deterministic user experience by guiding them to use the features as expected by the backend for seamless experience. We use popups on the frontend and code updates in the backend to render a seamless experience.*
 
 ## Test suite 
