@@ -40,7 +40,7 @@ We now have an automated test suite that runs every time code commits are made i
 A small overhaul of the codebase to make it more modular for improving compatibility with unit testing, increasing code coverage and scalability.
 
 ## Coding standards
-We believe that well documented, modular and clean code makes everyone's life easier. We have incorporated automated Pylint checks to make sure that every commit conforms to PEP8 python standards. We try our best to have score 10.00 to make sure our code is easy to work with (but with increasing codebase size, you could probably decide on a smaller threshold < 10.00). You can find workflow runs [here].(https://github.com/adipai/PopcornPicks/actions/workflows/pylint.yml)
+We believe that well documented, modular and clean code makes everyone's life easier. We have incorporated automated Pylint checks to make sure that every commit conforms to PEP8 python standards. We try our best to have score 10.00 to make sure our code is easy to work with (but with increasing codebase size, you could probably decide on a smaller threshold < 10.00). You can find workflow runs [here](https://github.com/adipai/PopcornPicks/actions/workflows/pylint.yml)
 
 ![Spaces and tabs](https://github.com/adipai/PopcornPicks/blob/master/asset/space_tab_gif.gif)
 
