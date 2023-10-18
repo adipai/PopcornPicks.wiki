@@ -5,6 +5,14 @@
 PopcornPicks is more than just a movie recommender system; it's a gateway to a world of cinematic adventures. With an ever-expanding library of films and a powerful recommendation algorithm, CineMate is here to transform the way you discover, enjoy, and connect with movies.
 
 ## Introduction
+
+<img
+  src="https://github.com/adipai/PopcornPicks/blob/master/asset/landing_page.png"
+  alt="Starship with iTerm2 and the Snazzy theme"
+  width="50%"
+  align="right"
+/>
+
 **"PopcornPicks: Your personalized movie guide!**
 
 - **Efficient:** Lightning-fast recommendations for movie buffs! 🚀
