@@ -6,6 +6,8 @@ This page is a brief summary of all the significant updates that we made from th
 
 We now have a sleek and more appealing user interface and experience, newly branded as 'PopcornPicks'. The process to use the web application is very intuitive and simple for any user who wants to get some movie recommendations based their previously liked movies, create a watchlist and have it emailed to themselves or their friends.
 
+![old](https://github.com/adipai/PopcornPicks/blob/master/asset/demo.gif) ![new](https://github.com/adipai/PopcornPicks/blob/master/asset/demo.gif)
+
 ## Email feature
 
 So you have a bunch of movie recommendations from our recommender system. What do you do with it? Tell us your email and we'll have it emailed to you with some beautiful font and extra information.
