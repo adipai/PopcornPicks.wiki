@@ -1,0 +1,45 @@
+# The Delta
+
+This page is a brief summary of all the significant updates that we made from the old version [here](https://github.com/git-ankit/MovieRecommender).
+
+## Brand new user interface 
+
+We now have a sleek and more appealing user interface and experience, newly branded as 'PopcornPicks'. The process to use the web application is very intuitive and simple for any user who wants to get some movie recommendations based their previously liked movies, create a watchlist and have it emailed to themselves or their friends.
+
+## Email feature
+
+So you have a bunch of movie recommendations from our recommender system. What do you do with it? Tell us your email and we'll have it emailed to you with some beautiful font and extra information.
+
+## Fixed bugs
+
+Some bugs we found in the initial version and the updates/solutions :
+1. Two characters required for movie search to trigger auto-complete
+The movie search feature took 2 characters to give auto-complete options. This can be fairly ambiguous for the user, particularly making them feel that the application isn't working.
+
+      *Solution: Type a character and you have auto-complete options. More characters you type, it changes accordingly.*
+
+2. Open-ended stuff or edge cases?
+How do you know what to? What if you don't select enough movies? What if you don't give all the feedback required to make a watchlist ? What if you don't tell us the names of your liked movies (no input altogther)?
+
+      *Solution: We have popups which deal with these edge cases and guide the user to follow the expected flow of control to have the best user experience with the we application.*
+
+3. Repetitive occurrence of selected movies in movie search
+Movies once chosen in the search showed up in the search auto-complete, available to be chosen again. This leads to splicing and key errors in the server logs.
+      *Solution: Users can choose a movie only once in the movie search (even if you like the movie so much 😆). The recommender system gets a unique list of inputs to do it's magic*
+
+4. No refresh on predict
+All buttons were open to be used irrespective of current state of the web application. This confuses the user, in that, gets them undecided on what to do next on the UI.
+      *Solution: Have a deterministic user experience by guiding them to use the features as expected by the backend for seamless experience. We use popups on the frontend and code updates in the backend to render a seamless experience.*
+
+## Test suite 
+We now have an automated test suite that runs every time code commits are made into the master branch, with code coverage report. 
+
+## Modularised code
+A small overhaul of the codebase to make it more modular for improving compatibility with unit testing, increasing code coverage and scalability.
+
+## Coding standards
+We believe that well documented, modular and clean code makes everyone's life easier. We have incorporated automated Pylint code standard checks to make sure that every commit conforms to PEP8 python standards. We try our best to have score 10.00 to make sure our code is easy to work with (but with increasing codebase size, you could probably decide on a smaller threshold < 10.00). 
+
+
+
+
