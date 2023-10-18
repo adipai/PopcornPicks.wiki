@@ -1,1 +1,26 @@
-# Process
+# Steps for setting up the repository and running the webapp
+
+**Step 1:**
+  **Git Clone the Repository** 
+  
+    git clone https://github.com/adipai/PopcornPicks.git
+    
+  (OR) Download the .zip file on your local machine from the following link
+  
+    https://github.com/adipai/PopcornPicks
+
+**Step 2:**
+   **Install the required packages by running the following command in the terminal** 
+   
+    pip install -r requirements.txt
+    
+**Step 3:**
+    **Run the following command in the terminal**
+
+    cd src/recommenderapp
+    python app.py
+    
+**Step 4:**
+    **Open the URL in your browser:**  
+
+      http://127.0.0.1:5000/
