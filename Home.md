@@ -22,5 +22,5 @@ PopcornPicks is more than just a movie recommender system; it's a gateway to a w
 - **Simple:** Easy installation and setup – start discovering great movies in no time!"
  
 ## System architecture
-![System architecture](https://github.com/adipai/PopcornPicks/blob/master/asset/system_architecture.jpg)
+![System architecture](https://github.com/adipai/PopcornPicks/blob/master/asset/system_architecture.svg)
 
