@@ -28,3 +28,5 @@
 **You can also leave Steps 2-4 and directly run the setup.py file for setting up all dependencies and running the web app!**
 
     python setup.py
+
+**NOTE: For the email notifier feature - make a new gmail account and replace the email and its password in the utils.py file.**
