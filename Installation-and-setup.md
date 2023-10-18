@@ -1,4 +1,4 @@
-# Steps for setting up the repository and running the webapp
+# Steps for setting up the repository and running the web app
 
 **Step 1:**
   **Git Clone the Repository** 
@@ -24,3 +24,5 @@
     **Open the URL in your browser:**  
 
       http://127.0.0.1:5000/
+
+**You can also leave Steps 2-4 and directly run the setup.py file for setting up all dependencies and running the web app!**
