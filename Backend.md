@@ -45,19 +45,19 @@
 ## Search.py
 **Class that handles the search feature of the landing page.**
 
-### starts_with(self, word)
+### starts_with(word)
 **Function to check movie prefix**<br/>
 **Input : word/initial character(s);<br/> Output : List of movies having that prefix**<br/>
 
-### anywhere(self, word, visited_words)
+### anywhere(word, visited_words)
 **Function to check visited words**<br/>
 **Input : Word and visited words;<br/> Output : Words that have not been visited**<br/>
 
-### results(self, word)
+### results(word)
 **Function to serve the result render**
 **Input : A word/initial character(s);<br/> Output : All titles starting with the given prompt.**<br/>
 
-### results_top_ten(self, word)
+### results_top_ten(word)
 **Function to get top 10 results**
 **Input : A word/initial character(s);<br/> Output : Top 10 titles starting with the given prompt (taken from [results](https://github.com/adipai/PopcornPicks/wiki/Backend/_edit#resultsself-word))**<br/>
 
