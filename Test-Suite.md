@@ -1,3 +1,5 @@
+Below we describe different test-case files that we have written for checking the working of PopcornPicks:
+
 # test_predict.py
 
 Here test cases are written to check if the recommendations made by PopcornPicks are of good quality. <br/>
