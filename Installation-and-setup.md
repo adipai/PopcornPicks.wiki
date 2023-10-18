@@ -29,4 +29,4 @@
 
     python setup.py
 
-**NOTE: For the email notifier feature - make a new gmail account and replace the email and its password in the utils.py file.**
+**NOTE: For the email notifier feature - make a new gmail account and replace the email and its password in the utils.py file(function: send_email_to_user(recipient_email, categorized_data)).**
