@@ -1,6 +1,7 @@
 # Templates
 
 ## [landing_page.html](https://github.com/adipai/PopcornPicks/blob/master/src/recommenderapp/templates/landing_page.html)
+A Welcoming page to greet the user, has links to contributors and repo
 
 ## [search_page.html](https://github.com/adipai/PopcornPicks/blob/master/src/recommenderapp/templates/search_page.html)
 
