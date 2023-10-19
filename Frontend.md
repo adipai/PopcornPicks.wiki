@@ -2,7 +2,7 @@
 
 Ah, the Landing Page! This is where the magic begins, where users take their first steps into the world of PopcornPicks. It's like the red carpet of your website - without the flashbulbs and paparazzi. 
 
-This template sets the stage for what's to come, and it better be good because the popcorn is popping, and the audience is waiting. 🍿
+This template sets the stage for what's to come, the info on contributors and it better be good because the popcorn is popping, and the audience is waiting. 🍿
 
 ---
 
