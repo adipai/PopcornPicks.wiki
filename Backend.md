@@ -1,6 +1,6 @@
 # Functions Description of the backend
 
-## App.py
+## [app.py](https://github.com/adipai/PopcornPicks/blob/master/src/recommenderapp/app.py)
 
 ### landing_page()
 **Renders to the landing page of the web-app**
@@ -23,7 +23,7 @@
 ### success()
 **Renders to the success page**
 
-## Utils.py
+## [utils.py](https://github.com/adipai/PopcornPicks/blob/master/src/recommenderapp/utils.py)
 
 ### create_colored_tags(genres)
 **Utility function to create colored tags for different movie genres**<br/>
@@ -42,7 +42,7 @@
 **Input : email of recipient_email and output of [beautify_feedback_data](https://github.com/adipai/PopcornPicks/wiki/Backend/_edit#beautify_feedback_datadata);<br/> Output: Sends email for valid email, otherwise raises exception in the server logs**<br/>
 
 
-## Search.py
+## [search.py](https://github.com/adipai/PopcornPicks/blob/master/src/recommenderapp/search.py)
 **Class that handles the search feature of the landing page.**
 
 ### starts_with(word)
