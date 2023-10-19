@@ -54,7 +54,7 @@ All buttons were open to be used irrespective of the current state of the web ap
 We now have an automated test suite(test_predict.py, test_search.py, test_util.py) that runs every time code commits are made into the master branch, with a code coverage report. The test suite workflow runs can be seen [here](https://github.com/adipai/PopcornPicks/actions/workflows/unittest.yml) and code coverage analysis [here](https://github.com/adipai/PopcornPicks/actions/workflows/codecoverage.yml).
 
 **A snapshot of the test suite-workflows being run every time we commit!**
-<img src="https://github.com/adipai/PopcornPicks/blob/master/asset/workflows.gif" width="700" height="400">
+<img src="https://github.com/adipai/PopcornPicks/blob/master/asset/workflows.gif" width="600" height="400">
 
 ## Modularised Code
 A small overhaul of the codebase to make it more modular for improving compatibility with proper doc-strings, unit testing, and increasing code coverage and scalability.
